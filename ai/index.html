@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Han Zhongshuai — AI 应用全栈 / Agent / 实时语音</title>
+  <meta name="description" content="Han Zhongshuai：11 年 iOS、3 年 Flutter。正在从零构建 AI 应用全栈作品：RAG、Agent 与实时语音。">
+  <!-- Draft until P1/P2 are live. Remove noindex after the first public project ships. -->
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="canonical" href="https://hanzhongshuai.github.io/ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Han Zhongshuai — AI 应用全栈 / Agent / 实时语音">
+  <meta property="og:description" content="11 年 iOS、3 年 Flutter。正在构建生产级 RAG、Agent 与实时语音体验。">
+  <meta property="og:url" content="https://hanzhongshuai.github.io/ai/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#07110e">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    // Apply the saved theme before first paint.
+    (function () {
+      try {
+        var saved = localStorage.getItem('hzs-theme');
+        var preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = saved || preferred;
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="HZS 首页">
+      <span class="brand-mark">HZS</span>
+      <span class="brand-name">Han Zhongshuai</span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#work">Projects</a>
+      <a href="#roadmap">Build log</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5 8.5 8.5 0 1 0 20.5 14.4Z"></path>
+        </svg>
+      </button>
+      <a class="button button--small button--outline" href="https://github.com/HanZhongShuai" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> AI APPLICATIONS · AGENTS · REAL-TIME VOICE</p>
+        <h1 id="hero-title">把 AI 做成<br><em>可靠的产品。</em></h1>
+        <p class="hero-lede">
+          我是 <strong>Han Zhongshuai</strong>，11 年 iOS、3 年 Flutter 工程师。正在从零构建 AI 应用全栈作品：<span class="text-accent">RAG</span>、<span class="text-accent">Agent</span> 与 <span class="text-accent">实时语音</span>。
+        </p>
+        <p class="hero-support">从日活 15 万+ 的社交 / 直播产品，走向可评测、可恢复、可运营的 AI 系统。</p>
+        <div class="hero-actions">
+          <a class="button button--primary" href="#work">查看在研项目 <span aria-hidden="true">↓</span></a>
+          <a class="button button--ghost" href="https://github.com/HanZhongShuai" target="_blank" rel="noopener noreferrer">github.com/HanZhongShuai <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-meta">北京 · Building in public · Last update 2026.12.30</p>
+      </div>
+
+      <aside class="now-card" aria-label="当前进度">
+        <div class="now-card__top">
+          <span class="mono-label">NOW / F0</span>
+          <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Foundation</span>
+        </div>
+        <p class="week-number"><span class="week-number__label">WEEK</span> 00<span class="week-number__total"> / 16</span></p>
+        <h2>先把地基<br>打牢。</h2>
+        <p class="now-card__desc">GitHub、作品集、目标岗位与环境。然后进入 16 周构建，每周都有可验证的产出。</p>
+
+        <ol class="next-list">
+          <li>
+            <span class="next-index">01</span>
+            <span class="next-copy"><strong>InsightBase</strong><small>RAG 知识库 · F1–F6</small></span>
+          </li>
+          <li>
+            <span class="next-index">02</span>
+            <span class="next-copy"><strong>AppPilot</strong><small>Agent · MCP · F7–F10</small></span>
+          </li>
+          <li>
+            <span class="next-index">03</span>
+            <span class="next-copy"><strong>VoiceBridge</strong><small>实时语音 · F11–F13</small></span>
+          </li>
+        </ol>
+
+        <div class="now-card__footer">
+          <span>16-week build in public</span>
+          <a href="#roadmap">Build log <span aria-hidden="true">↓</span></a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="proof" aria-label="11 年工程结果概览">
+      <div class="proof__intro">
+        <span class="mono-label">BEFORE AI / 2015—2026</span>
+        <p>不是从零开始。是把 11 年的生产交付经验，带到 AI 应用层。</p>
+      </div>
+      <div class="proof__stats">
+        <div class="stat">
+          <span class="stat__value">11<span class="stat__unit">yrs</span></span>
+          <span class="stat__label">iOS 工程</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">3<span class="stat__unit">yrs</span></span>
+          <span class="stat__label">Flutter</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">≈150<span class="stat__unit">K</span></span>
+          <span class="stat__label">LivU 平台 DAU</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value stat__value--crash">5‰ <span class="stat__arrow" aria-hidden="true">→</span> &lt;1‰</span>
+          <span class="stat__label">崩溃率</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">01 / BUILDING NOW</p>
+          <h2 id="work-title">三个项目，<em>一个目标。</em></h2>
+        </div>
+        <p class="section-intro">不是教程复刻。每一层都要做到能上线、能评测、能讲清楚；每个 Gate 都会公开代码、数据与复盘。</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-card__top">
+            <span class="mono-label">01 / RAG</span>
+            <span class="status-pill status-pill--next"><span class="status-dot" aria-hidden="true"></span> Next · F1–F6</span>
+          </div>
+          <div class="project-art" aria-hidden="true">
+            <svg class="art-svg" viewBox="0 0 420 180" role="presentation">
+              <g class="art-gridlines">
+                <path d="M0 45H420M0 90H420M0 135H420M70 0V180M140 0V180M210 0V180M280 0V180M350 0V180"></path>
+              </g>
+              <rect x="26" y="32" width="100" height="116" rx="14" class="art-box"></rect>
+              <rect x="160" y="32" width="100" height="116" rx="14" class="art-box"></rect>
+              <rect x="294" y="32" width="100" height="116" rx="14" class="art-box art-box--accent"></rect>
+              <path d="M48 56H104M48 70H90M48 84H98M48 106H76M48 120H92" class="art-ink"></path>
+              <path d="M182 56H238M182 70H224M182 84H232M182 106H210M182 120H226" class="art-ink"></path>
+              <path d="M316 56H372M316 70H358M316 84H366M316 106H344M316 120H360" class="art-ink"></path>
+              <path d="M126 64H160M126 116H160M260 64H294M260 116H294" class="art-flow"></path>
+              <circle cx="126" cy="64" r="3" class="art-dot"></circle>
+              <circle cx="126" cy="116" r="3" class="art-dot"></circle>
+              <circle cx="260" cy="64" r="3" class="art-dot"></circle>
+              <circle cx="260" cy="116" r="3" class="art-dot"></circle>
+              <circle cx="368" cy="138" r="10" class="art-check"><path d="M363 138l4 4 7-8" pathLength="1"></path></circle>
+              <text x="42" y="24" class="art-label">DOCS</text>
+              <text x="176" y="24" class="art-label">CHUNKS</text>
+              <text x="310" y="24" class="art-label art-label--accent">EVIDENCE</text>
+            </svg>
+          </div>
+          <h3>InsightBase</h3>
+          <p class="project-subtitle">带权限、引用与评测的 RAG 知识库</p>
+          <p class="project-desc">混合检索、重排、RBAC、离线评测。先把检索质量做成可验证的数字，再谈回答。</p>
+          <ul class="tag-list" aria-label="技术栈">
+            <li>FastAPI</li><li>Next.js</li><li>PostgreSQL / pgvector</li><li>Evals</li>
+          </ul>
+          <div class="project-card__footer">
+            <span>Full-stack · RAG</span>
+            <span>Repo soon</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__top">
+            <span class="mono-label">02 / AGENT</span>
+            <span class="status-pill status-pill--next"><span class="status-dot" aria-hidden="true"></span> Next · F7–F10</span>
+          </div>
+          <div class="project-art" aria-hidden="true">
+            <svg class="art-svg" viewBox="0 0 420 180" role="presentation">
+              <g class="art-gridlines">
+                <path d="M0 45H420M0 90H420M0 135H420M105 0V180M210 0V180M315 0V180"></path>
+              </g>
+              <path d="M150 90L92 50M150 90L92 130M270 90L328 50M270 90L328 130" class="art-flow"></path>
+              <circle cx="210" cy="90" r="48" class="art-box art-box--accent"></circle>
+              <circle cx="210" cy="90" r="35" class="art-inner"></circle>
+              <text x="196" y="95" class="art-label art-label--accent">AGENT</text>
+              <rect x="24" y="31" width="108" height="38" rx="19" class="art-node"></rect>
+              <rect x="24" y="111" width="108" height="38" rx="19" class="art-node"></rect>
+              <rect x="288" y="31" width="108" height="38" rx="19" class="art-node"></rect>
+              <rect x="288" y="111" width="108" height="38" rx="19" class="art-node art-node--dashed"></rect>
+              <text x="48" y="55" class="art-label">SEARCH</text>
+              <text x="49" y="135" class="art-label">CRASH</text>
+              <text x="314" y="55" class="art-label">DOCS</text>
+              <text x="308" y="135" class="art-label art-label--accent">APPROVE</text>
+              <circle cx="160" cy="73" r="3" class="art-dot"></circle>
+              <circle cx="160" cy="107" r="3" class="art-dot"></circle>
+              <circle cx="260" cy="73" r="3" class="art-dot"></circle>
+              <circle cx="260" cy="107" r="3" class="art-dot"></circle>
+              <path d="M324 120v10m-5-5h10" class="art-plus"></path>
+            </svg>
+          </div>
+          <h3>AppPilot</h3>
+          <p class="project-subtitle">移动研发团队的反馈 / 崩溃 / 发布分诊 Agent</p>
+          <p class="project-desc">MCP 工具、人工审批、幂等写操作、任务评测与 trace。不是一个聊天框，而是一条可控的行动链。</p>
+          <ul class="tag-list" aria-label="技术栈">
+            <li>LangGraph</li><li>MCP</li><li>Redis</li><li>Observability</li>
+          </ul>
+          <div class="project-card__footer">
+            <span>Agent · Reliability</span>
+            <span>Repo soon</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--voice reveal">
+          <div class="project-card__top">
+            <span class="mono-label">03 / VOICE</span>
+            <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Next · F11–F13</span>
+          </div>
+          <div class="project-art" aria-hidden="true">
+            <svg class="art-svg art-svg--wave" viewBox="0 0 420 180" role="presentation">
+              <g class="art-gridlines">
+                <path d="M0 45H420M0 90H420M0 135H420M105 0V180M210 0V180M315 0V180"></path>
+              </g>
+              <line x1="36" y1="90" x2="384" y2="90" class="art-baseline"></line>
+              <g class="wave-bars">
+                <rect x="44" y="76" width="5" height="28" rx="2.5" class="wave-bar"></rect>
+                <rect x="57" y="65" width="5" height="50" rx="2.5" class="wave-bar"></rect>
+                <rect x="70" y="80" width="5" height="20" rx="2.5" class="wave-bar"></rect>
+                <rect x="83" y="56" width="5" height="68" rx="2.5" class="wave-bar"></rect>
+                <rect x="96" y="73" width="5" height="34" rx="2.5" class="wave-bar"></rect>
+                <rect x="109" y="61" width="5" height="58" rx="2.5" class="wave-bar"></rect>
+                <rect x="122" y="42" width="5" height="96" rx="2.5" class="wave-bar wave-bar--accent"></rect>
+                <rect x="135" y="70" width="5" height="40" rx="2.5" class="wave-bar"></rect>
+                <rect x="148" y="55" width="5" height="70" rx="2.5" class="wave-bar"></rect>
+                <rect x="161" y="77" width="5" height="26" rx="2.5" class="wave-bar"></rect>
+                <rect x="174" y="64" width="5" height="52" rx="2.5" class="wave-bar"></rect>
+                <rect x="187" y="49" width="5" height="82" rx="2.5" class="wave-bar"></rect>
+                <rect x="200" y="72" width="5" height="36" rx="2.5" class="wave-bar"></rect>
+                <rect x="213" y="60" width="5" height="60" rx="2.5" class="wave-bar"></rect>
+                <rect x="226" y="34" width="5" height="112" rx="2.5" class="wave-bar wave-bar--accent"></rect>
+                <rect x="239" y="67" width="5" height="46" rx="2.5" class="wave-bar"></rect>
+                <rect x="252" y="52" width="5" height="76" rx="2.5" class="wave-bar"></rect>
+                <rect x="265" y="78" width="5" height="24" rx="2.5" class="wave-bar"></rect>
+                <rect x="278" y="63" width="5" height="54" rx="2.5" class="wave-bar"></rect>
+                <rect x="291" y="47" width="5" height="86" rx="2.5" class="wave-bar"></rect>
+                <rect x="304" y="71" width="5" height="38" rx="2.5" class="wave-bar"></rect>
+                <rect x="317" y="58" width="5" height="64" rx="2.5" class="wave-bar"></rect>
+                <rect x="330" y="43" width="5" height="94" rx="2.5" class="wave-bar wave-bar--accent"></rect>
+                <rect x="343" y="68" width="5" height="44" rx="2.5" class="wave-bar"></rect>
+                <rect x="356" y="54" width="5" height="72" rx="2.5" class="wave-bar"></rect>
+                <rect x="369" y="76" width="5" height="28" rx="2.5" class="wave-bar"></rect>
+              </g>
+              <text x="42" y="24" class="art-label">ASR</text>
+              <text x="196" y="24" class="art-label">AGENT</text>
+              <text x="352" y="24" class="art-label art-label--accent">TTS</text>
+            </svg>
+          </div>
+          <h3>VoiceBridge</h3>
+          <p class="project-subtitle">实时语音 / 多模态 Agent 的移动入口</p>
+          <p class="project-desc">流式 ASR → Agent → 流式 TTS，支持打断、弱网恢复、证据与审批。把 11 年 RTC 经验带进 AI 体验。</p>
+          <ul class="tag-list" aria-label="技术栈">
+            <li>SwiftUI / Flutter</li><li>RTC</li><li>Barge-in</li><li>Multimodal</li>
+          </ul>
+          <div class="project-card__footer">
+            <span>Real-time voice · Mobile</span>
+            <span>Repo soon</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="section-note">公开仓库、Demo 与评测数据会随每个 Gate 更新；进度以本页 Last update 为准。</p>
+    </section>
+
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">02 / BUILD LOG</p>
+          <h2 id="roadmap-title">16 周，<em>从 0 到可交付。</em></h2>
+        </div>
+        <p class="section-intro">目标 16 周、18 周缓冲。每周 30–32 小时；先做评测与可靠性，再谈“上线”。</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item is-current">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date">F0 · 2026.12</span>
+          <h3>Foundation</h3>
+          <p>GitHub、作品集、目标岗位与环境。</p>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date">F1–F6 · 2027.01–02</span>
+          <h3>InsightBase</h3>
+          <p>全栈 + RAG + 评测。<br>目标：第一个可访问的 AI 作品。</p>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date">F7–F10 · 2027.02–03</span>
+          <h3>AppPilot</h3>
+          <p>Agent Loop、MCP、审批、幂等、评测与 trace。</p>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date">F11–F13 · 2027.03–04</span>
+          <h3>Production + VoiceBridge</h3>
+          <p>生产化；实时语音 / 多模态 Agent 移动端。</p>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date">F14–F16 · 2027.04</span>
+          <h3>Conversations</h3>
+          <p>面试、系统设计、项目深挖与下一站。</p>
+        </li>
+      </ol>
+
+      <div class="roadmap-foot">
+        <span class="mono-label">CURRENT / F0</span>
+        <div class="progress" role="progressbar" aria-label="16 周构建进度" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0">
+          <span class="progress__bar"></span>
+        </div>
+        <span class="mono-label">WEEK 00 / 16</span>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="experience-copy">
+        <p class="section-kicker">03 / BEFORE AI</p>
+        <h2 id="experience-title">11 年，<em>把复杂系统做稳。</em></h2>
+        <p>长期负责社交 / 直播产品的 iOS 端，独立承担从架构、性能、稳定性到发布的全链路。</p>
+        <p>过去的能力不会浪费：实时流、状态机、性能预算、失败恢复与端到端交付，正是 AI 产品从 Demo 走向生产最缺的部分。</p>
+        <div class="focus-block">
+          <span class="mono-label">FOCUS NOW</span>
+          <ul class="focus-list">
+            <li>Python / FastAPI</li><li>TypeScript / Next.js</li><li>RAG / Evals</li><li>Agent / MCP</li><li>Real-time voice</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="experience-panel">
+        <div class="role">
+          <p class="mono-label">2015.05 — 2026.11</p>
+          <h3>北京莱熙科技有限公司</h3>
+          <p>iOS 开发工程师 · 社交 / 音视频 / 直播</p>
+        </div>
+        <ul class="impact-list">
+          <li>
+            <span class="impact-index">01</span>
+            <div><strong>Ownership</strong><p>LivU iOS 端独立负责人；平台 DAU 约 15 万；主导组件化重构，clean 全量编译 8–10 分钟降至 3 分钟。</p></div>
+          </li>
+          <li>
+            <span class="impact-index">02</span>
+            <div><strong>Data &amp; performance</strong><p>重构消息数据库：会话列表从十几分钟白屏，到数据准备 &lt;300ms；崩溃率约 5‰ → &lt;1‰。</p></div>
+          </li>
+          <li>
+            <span class="impact-index">03</span>
+            <div><strong>Real-time</strong><p>TopChat RTC 接入层从 1v1 对等模式重构为发布 / 订阅；支撑主播推流、观众拉流与连麦切换。</p></div>
+          </li>
+          <li>
+            <span class="impact-index">04</span>
+            <div><strong>Cross-platform</strong><p>DesiLive Flutter 双端语聊房 0→1；确立控制面走 Channel、数据面走原生的边界。</p></div>
+          </li>
+        </ul>
+        <ul class="tag-list tag-list--muted" aria-label="过往技术栈">
+          <li>Objective-C</li><li>Swift</li><li>SwiftUI</li><li>Flutter</li><li>RTC</li><li>OpenGL</li><li>SQLite</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="section-kicker">04 / NEXT</p>
+      <h2 id="contact-title">把作品做完，<br><em>寻找下一支团队。</em></h2>
+      <p>如果你正在做 AI 应用、Agent 或实时语音产品，并且在意“能不能稳定交付”，欢迎交流。</p>
+      <div class="contact-actions">
+        <a class="button button--primary" href="https://github.com/HanZhongShuai" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button button--ghost" href="https://hanzhongshuai.github.io/" target="_blank" rel="noopener noreferrer">Old blog <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026–2027 Han Zhongshuai · HZS</span>
+    <span>Built in public · Plain HTML / CSS / JS · No trackers</span>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
