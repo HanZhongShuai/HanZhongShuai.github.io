@@ -1336,6 +1336,56 @@ button {
   line-height: 1.8;
 }
 
+.contact-direct {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 28px auto 0;
+}
+
+.contact-direct a,
+.contact-direct button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  appearance: none;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.contact-direct a > span:first-child,
+.contact-direct button > span:first-child {
+  color: var(--dim);
+  font-size: 0.57rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.contact-direct a:hover,
+.contact-direct button:hover {
+  border-color: var(--accent);
+  background: var(--surface-strong);
+  transform: translateY(-1px);
+}
+
+.contact-direct .copy-state {
+  color: var(--accent);
+  font-size: 0.58rem;
+  letter-spacing: 0.02em;
+}
+
 .contact-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1584,6 +1634,16 @@ button {
   .contact-actions {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .contact-direct {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-direct a,
+  .contact-direct button {
+    justify-content: center;
   }
 
   .contact-actions .button {
