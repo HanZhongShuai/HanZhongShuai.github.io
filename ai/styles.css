@@ -1049,6 +1049,16 @@ button {
   text-transform: uppercase;
 }
 
+.project-card__footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.project-card__footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* reveal only when JS is on */
 .js .reveal {
   opacity: 0;
